@@ -1,102 +1,102 @@
 [
  {
   "rank": 1,
-  "team": "Turbo Creamer",
-  "manager": "ctay",
-  "score": 89.1,
-  "record": "8-3-0",
-  "pf": 1368.74,
-  "form": 149.74,
-  "blurb": "8-3 with 1368.74 PF (#1 in the league). The team everyone is chasing."
+  "team": "Jonathan (Taylor’s Version)",
+  "manager": "lem0324",
+  "score": 88.3,
+  "record": "8-3-1",
+  "pf": 1527.38,
+  "form": 142.72,
+  "blurb": "8-3-1 with 1527.38 PF (#1 in the league). The team everyone is chasing."
  },
  {
   "rank": 2,
-  "team": "Jonathan (Taylor’s Version)",
-  "manager": "lem0324",
-  "score": 74.1,
-  "record": "7-3-1",
-  "pf": 1359.98,
-  "form": 121.68,
-  "blurb": "7-3-1, 1359.98 PF (#2). Coming off a 118.04-point win."
+  "team": "Turbo Creamer",
+  "manager": "ctay",
+  "score": 78.3,
+  "record": "8-4-0",
+  "pf": 1487.3,
+  "form": 130.96,
+  "blurb": "Hottest stretch around: 130.96 per game over the last two. Last out: L 118.56-167.40."
  },
  {
   "rank": 3,
   "team": "Slender Father Of 2",
   "manager": "jamie",
-  "score": 60.5,
-  "record": "6-5-0",
-  "pf": 1283.52,
-  "form": 128.96,
-  "blurb": "Hottest stretch around: 128.96 per game over the last two. Last out: W 126.16-76.92."
+  "score": 64.1,
+  "record": "7-5-0",
+  "pf": 1405.52,
+  "form": 124.08,
+  "blurb": "7-5, 1405.52 PF (#5). Coming off a 122.00-point win."
  },
  {
   "rank": 4,
   "team": "Big Load Boy",
   "manager": "pmay",
-  "score": 58.2,
-  "record": "6-5-0",
-  "pf": 1259.86,
-  "form": 131.68,
-  "blurb": "Hottest stretch around: 131.68 per game over the last two. Last out: W 124.20-89.36."
+  "score": 58.1,
+  "record": "7-5-0",
+  "pf": 1370.8,
+  "form": 117.57,
+  "blurb": "7-5 on just 1370.80 PF (#6). Wins are wins, but the schedule has been kind."
  },
  {
   "rank": 5,
-  "team": "The Mailman",
-  "manager": "Jake",
-  "score": 51.3,
-  "record": "7-4-0",
-  "pf": 1275.5,
-  "form": 101.65,
-  "blurb": "7-4, 1275.50 PF (#5). Coming off a 81.16-point loss."
+  "team": "Christian’s Team",
+  "manager": "Christian",
+  "score": 57.7,
+  "record": "4-8-0",
+  "pf": 1428,
+  "form": 127.61,
+  "blurb": "1428.00 PF is #3 in the league, but the record says 4-8. The points are there; the luck isn't."
  },
  {
   "rank": 6,
   "team": "ETN Dat Boutte",
   "manager": "Andrew",
-  "score": 42.8,
-  "record": "4-7-0",
-  "pf": 1318.44,
-  "form": 92.46,
-  "blurb": "1318.44 PF is #3 in the league, but the record says 4-7. The points are there; the luck isn't."
+  "score": 47.9,
+  "record": "4-8-0",
+  "pf": 1424.06,
+  "form": 102.13,
+  "blurb": "4-8, 1424.06 PF (#4). Coming off a 105.62-point loss."
  },
  {
   "rank": 7,
-  "team": "Christian’s Team",
-  "manager": "Christian",
-  "score": 31.3,
-  "record": "3-8-0",
-  "pf": 1269.14,
-  "form": 90.98,
-  "blurb": "3-8, averaging 90.98 over the last two (#10 in form). Time to tinker."
+  "team": "The Mailman",
+  "manager": "Jake",
+  "score": 39.5,
+  "record": "7-5-0",
+  "pf": 1342.84,
+  "form": 74.25,
+  "blurb": "7-5 on just 1342.84 PF (#7). Wins are wins, but the schedule has been kind."
  },
  {
   "rank": 8,
-  "team": "Chris Jones’s Pecker",
-  "manager": "Jacob",
-  "score": 28.2,
-  "record": "6-5-0",
-  "pf": 1137.42,
-  "form": 103.45,
-  "blurb": "6-5 on just 1137.42 PF (#9). Wins are wins, but the schedule has been kind."
+  "team": "Ted D's Team",
+  "manager": "Ted D",
+  "score": 38,
+  "record": "3-8-1",
+  "pf": 1294.64,
+  "form": 115.66,
+  "blurb": "3-8-1, 1294.64 PF (#8). Coming off a 154.40-point loss."
  },
  {
   "rank": 9,
-  "team": "Boner Nix",
-  "manager": "KevinB",
-  "score": 23.6,
-  "record": "4-7-0",
-  "pf": 1129.76,
-  "form": 112.34,
-  "blurb": "4-7, 1129.76 PF (#10). Coming off a 105.68-point win."
+  "team": "Chris Jones’s Pecker",
+  "manager": "Jacob",
+  "score": 35.9,
+  "record": "7-5-0",
+  "pf": 1236.56,
+  "form": 94.25,
+  "blurb": "7-5 on just 1236.56 PF (#9). Wins are wins, but the schedule has been kind."
  },
  {
   "rank": 10,
-  "team": "Ted D's Team",
-  "manager": "Ted D",
-  "score": 18.6,
-  "record": "3-7-1",
-  "pf": 1140.24,
-  "form": 101.12,
-  "blurb": "3-7-1, averaging 101.12 over the last two (#8 in form). Time to tinker."
+  "team": "Boner Nix",
+  "manager": "KevinB",
+  "score": 15.6,
+  "record": "4-8-0",
+  "pf": 1185.18,
+  "form": 80.55,
+  "blurb": "4-8, averaging 80.55 over the last two (#9 in form). Time to tinker."
  }
 ]
